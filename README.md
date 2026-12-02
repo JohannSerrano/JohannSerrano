@@ -71,6 +71,7 @@ Me enfoco en escribir código mantenible —**Clean Architecture, principios SOL
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=000" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
@@ -82,26 +83,37 @@ Me enfoco en escribir código mantenible —**Clean Architecture, principios SOL
 
 ## Proyecto destacado
 
-### 💇‍♀️ [Marly Centro de Belleza](https://github.com/TU_USUARIO/REPO)
+### 💇‍♀️ [Marly Centro de Belleza](https://marly-centro-belleza.onrender.com)
 
 Sistema web completo para la gestión de un centro de belleza: los clientes consultan servicios y agendan citas, y el negocio administra su operación desde un panel propio.
 
-- Catálogo de servicios y agendamiento de citas en línea.
-- Registro e inicio de sesión de clientes.
-- Panel administrativo para gestionar servicios, trabajadores y citas (futuras e historial).
-- Carga y gestión de imágenes en la nube.
-- Desplegado con base de datos administrada y almacenamiento de medios externo.
+<p>
+  <a href="https://marly-centro-belleza.onrender.com"><img src="https://img.shields.io/badge/Ver_demo-C9A227?style=for-the-badge&logo=render&logoColor=white" /></a>
+</p>
+
+> La demo corre en un plan gratuito: la primera carga puede tardar unos 50 segundos mientras el servidor despierta.
+
+- Catálogo de servicios con selección múltiple y agendamiento de citas en 4 pasos (servicios → profesional → horario → confirmación).
+- Registro e inicio de sesión de clientes, también con **Google (OAuth 2.0)**, y recuperación de contraseña.
+- Gestión de citas por parte del cliente: consultar, modificar y cancelar.
+- Panel administrativo: servicios, personal por área, citas por fecha, asistencia y configuración del sitio.
+- Imágenes de servicios y personal almacenadas en **Cloudinary**; modo claro/oscuro.
+- Desplegado con Docker en Render y base de datos PostgreSQL administrada en Supabase.
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" />
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-  <img src="https://img.shields.io/badge/Aiven-FF3E6C?style=flat-square&logo=aiven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=000" />
 </p>
+
+<sub>Proyecto académico desarrollado en equipo con Karen Erazo.</sub>
 
 ---
 
@@ -133,8 +145,8 @@ Sistema web completo para la gestión de un centro de belleza: los clientes cons
 ## Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JohannSerrano&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohannSerrano&layout=compact&hide_border=true&theme=transparent" />
 </p>
 
 ---
