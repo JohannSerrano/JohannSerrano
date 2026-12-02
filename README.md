@@ -145,8 +145,12 @@ Sistema web completo para la gestión de un centro de belleza: los clientes cons
 ## Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JohannSerrano&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohannSerrano&layout=compact&hide_border=true&theme=transparent" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JohannSerrano&theme=transparent" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JohannSerrano&theme=transparent" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JohannSerrano&theme=transparent&hide_border=true&locale=es" />
 </p>
 
 ---
